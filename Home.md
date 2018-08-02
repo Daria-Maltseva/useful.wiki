@@ -1,6 +1,6 @@
 Welcome to the useful wiki!
 
-### Complete text file out of several:
+### Complete text file out of several
 ```
 getwd()
 files <- dir()
@@ -64,4 +64,15 @@ description <- function(netFile,csvFile,T){
 T <- read.csv('titles.csv',sep=";",colClasses="character")
 T$code <- 1
 d <- description(netFile = 'SPC_MGP(18).net', csvFile = 'titles.csv', T = T)
+```
+### RIS to WoS format 
+```
+ris <- readLines("Additional_RIS_DataBase.txt")
+T <- ris[nchar(ris)>0]
+writeLines(T,"RISC.txt")
+
+T <- gsub("^T1","TI",gsub("^Y1","PY",gsub("^PB","PU",gsub("^KW","DE",gsub("^TY","PT",gsub("  -","",T))))))
+T <- gsub("^JO","SO",gsub("^AD","PI",gsub("^SP","BP",T)))
+Encoding(T) <- "UTF-8"
+writeLines(T,"AdditionalRIS.WoS")
 ```
