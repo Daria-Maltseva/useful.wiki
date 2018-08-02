@@ -76,3 +76,5 @@ T <- gsub("^JO","SO",gsub("^AD","PI",gsub("^SP","BP",T)))
 Encoding(T) <- "UTF-8"
 writeLines(T,"AdditionalRIS.WoS")
 ```
+
+[WoS data fields description](https://images.webofknowledge.com/images/help/WOS/hs_wos_fieldtags.html)
