@@ -71,8 +71,17 @@ ris <- readLines("Additional_RIS_DataBase.txt")
 T <- ris[nchar(ris)>0]
 writeLines(T,"RISC.txt")
 
-T <- gsub("^T1","TI",gsub("^Y1","PY",gsub("^PB","PU",gsub("^KW","DE",gsub("^TY","PT",gsub("  -","",T))))))
-T <- gsub("^JO","SO",gsub("^AD","PI",gsub("^SP","BP",T)))
+  T <- gsub("^JO","SO",
+       gsub("^AD","PI",
+       gsub("^SP","BP",
+       gsub("^A1","AU",
+       gsub("^T1","TI",
+       gsub("^Y1","PY",
+       gsub("^PB","PU",
+       gsub("^KW","DE",
+       gsub("^TY (\\S)(\\S*)","PT \\1",
+       gsub("  -","",ris[nchar(ris)>0]))))))))))
+
 Encoding(T) <- "UTF-8"
 writeLines(T,"AdditionalRIS.WoS")
 ```
