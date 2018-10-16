@@ -1,11 +1,10 @@
 Python 2.7.12 (v2.7.12:d33e0cf91556, Jun 27 2016, 15:19:22) [MSC v.1500 32 bit (Intel)] on win32
 Type "copyright", "credits" or "license()" for more information.
+```
 >>> 
 =================== RESTART: C:\WoS2Pajek\WoS2Pajek15.pyw ===================
-
 *** WoS2Pajek 1.5 
 by V. Batagelj, February 23, 2017 / March 23, 2007
-
 WoS2Pajek parameters
 WoS  dir:  C:\WoS2Pajek
 ML   dir:  c:\Python27\Lib\site-packages\MontyLingua-2.1\Python
@@ -91,7 +90,7 @@ number of duplicates =  21
 clean WoS data  : clean.WoS
 works + titles  : titles.csv
 works index file: vtxIndex.txt
-```
+
 *** FILES:
 year of publication partition: C:/Mail.Ru Cloud/ANR HSE/ANR Projects/Biopolitics/WoS2Pajek\Year.clu    
 described / cited only partition: C:/Mail.Ru Cloud/ANR HSE/ANR Projects/Biopolitics/WoS2Pajek\DC.clu    
