@@ -1,6 +1,6 @@
+```
 Python 2.7.12 (v2.7.12:d33e0cf91556, Jun 27 2016, 15:19:22) [MSC v.1500 32 bit (Intel)] on win32
 Type "copyright", "credits" or "license()" for more information.
-```
 >>> 
 =================== RESTART: C:\WoS2Pajek\WoS2Pajek15.pyw ===================
 *** WoS2Pajek 1.5 
@@ -102,5 +102,5 @@ works X authors  network: C:/Mail.Ru Cloud/ANR HSE/ANR Projects/Biopolitics/WoS2
 finished: Tue Oct 16 16:00:05 2018     
 time used:  0:03:06.426000    
 ***
-```
 Close console?
+```
