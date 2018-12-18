@@ -87,3 +87,23 @@ writeLines(T,"AdditionalRIS.WoS")
 ```
 
 [WoS data fields description](https://images.webofknowledge.com/images/help/WOS/hs_wos_fieldtags.html)
+
+## Counting percentages in R (used for clustering)
+```
+####
+options(scipen=999)
+number<-read.table(file="Ct'simple islands.clu", sep=",", header=FALSE, skip=1)
+t<-table(number)
+head(t)
+
+DT <- data.table(t)
+head(DT)
+
+DT_ord <- DT[, .(N1 = length(unique(number))), by = N]
+DT_ord
+DT_ord$total <- DTordered$N * DTordered$N1
+
+DT_ord[, total2 := sum(total)]
+DT_ord[, percen := total/total2]
+DT_ord
+```
