@@ -90,20 +90,19 @@ writeLines(T,"AdditionalRIS.WoS")
 
 ## Counting percentages in R (used for clustering)
 ```
-####
 options(scipen=999)
-number<-read.table(file="Ct'simple islands.clu", sep=",", header=FALSE, skip=1)
+number<-read.table(file="Ct'islands.clu", sep=",", header=FALSE, skip=1)
 t<-table(number)
 head(t)
 
-DT <- data.table(t)
-head(DT)
+DT1 <- data.table(t)
+head(DT1)
 
-DT_ord <- DT[, .(N1 = length(unique(number))), by = N]
-DT_ord
-DT_ord$total <- DTordered$N * DTordered$N1
+DT1_ord <- DT1[, .(N1 = length(unique(number))), by = N]
+DT1_ord
+DT1_ord$total <- DT1_ord$N * DT1_ord$N1
 
-DT_ord[, total2 := sum(total)]
-DT_ord[, percen := total/total2]
-DT_ord
+DT1_ord[, total2 := sum(total)]
+DT1_ord[, percen := total/total2]
+DT1_ord
 ```
