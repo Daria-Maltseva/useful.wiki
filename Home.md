@@ -1,5 +1,9 @@
 Welcome to the useful wiki!
 
+### Macros in Pajek 
+
+Link to [macros](https://github.com/bavla/biblio/tree/master/Pajek/macro)
+
 ### Complete text file out of several
 ```
 getwd()
