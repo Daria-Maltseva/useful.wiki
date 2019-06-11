@@ -1,9 +1,5 @@
 Welcome to the useful wiki!
 
-### Link to data 
-
-Citation [data for Tomsk](https://cloud.mail.ru/public/541w/2yr6fyLK9)
-
 ### Macros in Pajek 
 
 Link to [macros](https://github.com/bavla/biblio/tree/master/Pajek/macro)
