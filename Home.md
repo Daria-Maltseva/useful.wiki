@@ -1,5 +1,9 @@
 Welcome to the useful wiki!
 
+### Counting characters
+
+https://app.uio.no/ifi/texcount/howto.html
+
 ### Macros in Pajek 
 
 Link to [macros](https://github.com/bavla/biblio/tree/master/Pajek/macro)
