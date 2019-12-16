@@ -114,3 +114,15 @@ DT1_ord[, total2 := sum(total)]
 DT1_ord[, percen := total/total2]
 DT1_ord
 ```
+
+## To limit the axe in R plot
+```
+d <- read.csv("./Cite_outdegree.vec",header=FALSE,skip=1)$V1
+t <- table(d)
+head(t)
+x <- as.numeric(names(t))
+head(x)
+head(t)
+plot(x,t,log="xy",pch=16,cex=1,cex.lab = 1.5, cex.axis = 1.5, xlab='outdegree',ylab='freq', ylim = c(1,610))
+help(plot)
+```
