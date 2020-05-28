@@ -98,6 +98,8 @@ writeLines(T,"AdditionalRIS.WoS")
 
 ## Counting percentages in R (used for clustering)
 ```
+library(data.table)
+
 options(scipen=999)
 number<-read.table(file="Ct'islands.clu", sep=",", header=FALSE, skip=1)
 t<-table(number)
