@@ -129,4 +129,5 @@ plot(x,t,log="xy",pch=16,cex=1,cex.lab = 1.5, cex.axis = 1.5, xlab='outdegree',y
 help(plot)
 ```
 
+## WoS2Pajek
 Link to [WoS2Pajek](https://docs.google.com/document/d/1ELk9X03MGDjoqClULSO2FyCwxhY8guE7rF4zHWskE0Y/edit?usp=sharing)
